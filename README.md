@@ -3,6 +3,8 @@
   <img alt="Ethan Brown: M.A. student in Economics at the University of Tennessee, Knoxville. Applied microeconomics and causal inference." src="assets/portfetch-light.svg">
 </picture>
 
+<p align="center"><a href="https://github.com/ethanbrownecon/portfetch"><img src="https://img.shields.io/badge/made%20with-portfetch-1f6feb?style=for-the-badge" alt="Made with portfetch"></a></p>
+
 [Website](https://sites.google.com/view/ethanbrownecon/home) · [LinkedIn](https://www.linkedin.com/in/ethanbrownecon/) · [Email](mailto:ebrown0715@gmail.com)
 
 I'm an M.A. student in economics at the University of Tennessee, Knoxville, with B.S. degrees in economics and data analytics from Berry College. I study how public policy changes behavior and markets, using quasi-experimental designs: environmental and energy economics, the economics of crime, and housing. Code and data for my projects are below.
@@ -33,6 +35,3 @@ I'm an M.A. student in economics at the University of Tennessee, Knoxville, with
 **Methods:** difference in differences, synthetic difference in differences, panel data, experimental design, machine learning, geospatial analysis.
 **Software:** Stata, R, Python, SQL, MATLAB, LaTeX, Power BI.
 
-<br>
-
-<p align="center"><a href="https://github.com/ethanbrownecon/portfetch"><img src="https://img.shields.io/badge/made%20with-portfetch-1f6feb?style=for-the-badge" alt="Made with portfetch"></a></p>
