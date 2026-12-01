@@ -35,4 +35,4 @@ I'm an M.A. student in economics at the University of Tennessee, Knoxville, with
 
 <br>
 
-<p align="center"><sub>Profile card made with <a href="https://github.com/ethanbrownecon/portfetch">portfetch</a></sub></p>
+<p align="center"><a href="https://github.com/ethanbrownecon/portfetch"><img src="https://img.shields.io/badge/made%20with-portfetch-1f6feb?style=for-the-badge" alt="Made with portfetch"></a></p>
