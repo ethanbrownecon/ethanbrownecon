@@ -7,11 +7,13 @@ line_height: 18
 github_user: ethanbrownecon
 
 ascii:
-  image: assets/photo.png
-  columns: 64
-  charset: detailed
-  contrast: 1.3
-  background_threshold: 240
+  image: assets/portrait.jpg
+  columns: 72
+  charset: letters
+  contrast: 1.6
+  brightness: 1.1
+  remove_background: true
+  background_tolerance: 14
 
 lines:
   - Role: M.A. student in Economics
