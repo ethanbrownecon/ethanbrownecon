@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
-  <img alt="Ethan Brown: M.A. student in Economics at the University of Tennessee, Knoxville. Applied microeconomics and causal inference." src="assets/light_mode.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/portfetch-dark.svg">
+  <img alt="Ethan Brown: M.A. student in Economics at the University of Tennessee, Knoxville. Applied microeconomics and causal inference." src="assets/portfetch-light.svg">
 </picture>
 
 [Website](https://sites.google.com/view/ethanbrownecon/home) · [LinkedIn](https://www.linkedin.com/in/ethanbrownecon/) · [Email](mailto:ebrown0715@gmail.com)

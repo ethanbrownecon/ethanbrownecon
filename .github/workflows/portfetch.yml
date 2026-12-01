@@ -1,4 +1,4 @@
-name: Update profile card
+name: portfetch
 
 on:
   workflow_dispatch:            # run by hand from the Actions tab
@@ -6,7 +6,7 @@ on:
     - cron: "0 6 * * *"         # daily, keeps GitHub stats and uptime fresh
   push:
     branches: [main]
-    paths: ["neofetch.yml", "assets/**"]
+    paths: ["portfetch.yml", "assets/**"]
 
 permissions:
   contents: write
@@ -16,4 +16,4 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: ethanbrownecon/readme-neofetch@v1
+      - uses: ethanbrownecon/portfetch@v2
