@@ -1,6 +1,9 @@
-# Ethan Brown
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/dark_mode.svg">
+  <img alt="Ethan Brown: M.A. student in Economics at the University of Tennessee, Knoxville. Applied microeconomics and causal inference." src="assets/light_mode.svg">
+</picture>
 
-M.A. Economics student at the University of Tennessee, Knoxville, with dual B.S. degrees in Economics and Data Analytics from Berry College. I work on applied microeconomics and causal inference, with particular interest in environmental and energy economics, the economics of crime, and public policy evaluation.
+[Website](https://sites.google.com/view/ethanbrownecon/home) · [LinkedIn](https://www.linkedin.com/in/ethanbrownecon/) · [Email](mailto:ebrown0715@gmail.com)
 
 ## Selected projects
 
@@ -9,13 +12,3 @@ M.A. Economics student at the University of Tennessee, Knoxville, with dual B.S.
 - [Airbnb price prediction](https://github.com/ethanbrownecon/Final-Project-Airbnb-Price-Prediction-Geospatial-Analysis): six machine learning models on more than 100,000 listings.
 - [GPS horse race simulator](https://github.com/ethanbrownecon/gps-horse-race-simulator): predictive modeling and an interactive dashboard built for The Econ Games 2026.
 - [Technical skills for economics](https://github.com/ethanbrownecon/econ-toolkit): an open guide to Git, R, Stata, Python, SQL, and reproducible research.
-
-## Tools
-
-Stata, R, Python, SQL, Power BI, and LaTeX.
-
-## Contact
-
-- Email: ebrown0715@gmail.com
-- LinkedIn: https://www.linkedin.com/in/ethanbrownecon/
-- Website: https://sites.google.com/view/ethanbrownecon/home

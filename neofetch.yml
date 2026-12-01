@@ -1,0 +1,48 @@
+# Profile card config. Rendered by https://github.com/ethanbrownecon/readme-neofetch
+
+header: ethan@brownecon
+width: 58
+font_size: 13
+line_height: 18
+github_user: ethanbrownecon
+
+ascii:
+  image: assets/portrait.jpg
+  columns: 72
+  charset: letters
+  contrast: 1.6
+  brightness: 1.1
+  remove_background: true
+  background_tolerance: 14
+
+lines:
+  - Role: M.A. student in Economics
+  - Host: University of Tennessee, Knoxville
+  - Undergrad: Berry College
+  - Degrees: B.S. Economics, B.S. Data Analytics
+  -
+  - Research: Applied microeconomics
+  - Research: Causal inference
+  - Research: Environmental and energy economics
+  - Research: Economics of crime
+  - Research: Public policy evaluation
+  -
+  - Methods.Causal: DiD, synthetic DiD
+  - Methods.Predictive: Machine learning, geospatial
+  - Tools.Languages: Stata, R, Python, SQL
+  - Tools.Other: Power BI, LaTeX
+  - section: Contact
+  - Email: ebrown0715@gmail.com
+  - Website: sites.google.com/view/ethanbrownecon
+  - LinkedIn: linkedin.com/in/ethanbrownecon
+  - GitHub: ethanbrownecon
+  - Location: Knoxville, Tennessee
+  - section: GitHub Stats
+  - Repos: "{repos}"
+  - Stars: "{stars}"
+  - Followers: "{followers}"
+  - Commits: "{commits}"
+
+output:
+  light: assets/light_mode.svg
+  dark: assets/dark_mode.svg
