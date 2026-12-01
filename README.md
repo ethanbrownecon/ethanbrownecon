@@ -3,7 +3,7 @@
   <img alt="Ethan Brown: M.A. student in Economics at the University of Tennessee, Knoxville. Applied microeconomics and causal inference." src="assets/portfetch-light.svg">
 </picture>
 
-<p align="center"><a href="https://github.com/ethanbrownecon/portfetch"><img src="https://img.shields.io/badge/made%20with-portfetch-1f6feb?style=for-the-badge" alt="Made with portfetch"></a></p>
+<p align="center"><sub>Profile card made with <a href="https://github.com/ethanbrownecon/portfetch">portfetch</a></sub></p>
 
 [Website](https://sites.google.com/view/ethanbrownecon/home) · [LinkedIn](https://www.linkedin.com/in/ethanbrownecon/) · [Email](mailto:ebrown0715@gmail.com)
 
